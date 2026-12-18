@@ -14,9 +14,7 @@
 
 \<br/>
 
-\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-7C3AED?style=for-the-badge&logo=protonvpn&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-7C3AED?style=for-the-badge\&logo=protonvpn\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/PLATFORM-KALI_LINUX-111827?style=for-the-badge&logo=kalilinux&logoColor=8B5CF6](https://img.shields.io/badge/PLATFORM-KALI_LINUX-111827?style=for-the-badge\&logo=kalilinux\&logoColor=8B5CF6)"/>
-\<img src="[https://img.shields.io/badge/IDENTITY-SECURITY_RESEARCHER-312E81?style=for-the-badge&logo=hackthebox&logoColor=67E8F9](https://img.shields.io/badge/IDENTITY-SECURITY_RESEARCHER-312E81?style=for-the-badge\&logo=hackthebox\&logoColor=67E8F9)"/>
+\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-7C3AED?style=for-the-badge&logo=protonvpn&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-7C3AED?style=for-the-badge\&logo=protonvpn\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PLATFORM-KALI_LINUX-111827?style=for-the-badge&logo=kalilinux&logoColor=8B5CF6](https://img.shields.io/badge/PLATFORM-KALI_LINUX-111827?style=for-the-badge\&logo=kalilinux\&logoColor=8B5CF6)"/> \<img src="[https://img.shields.io/badge/IDENTITY-SECURITY_RESEARCHER-312E81?style=for-the-badge&logo=hackthebox&logoColor=67E8F9](https://img.shields.io/badge/IDENTITY-SECURITY_RESEARCHER-312E81?style=for-the-badge\&logo=hackthebox\&logoColor=67E8F9)"/>
 
 \<br/>\<br/>
 
@@ -79,13 +77,9 @@ Learn something new every day.
 
 ### SECURITY INTERESTS
 
-\<img src="[https://img.shields.io/badge/CYBERSECURITY-6D28D9?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/CYBERSECURITY-6D28D9?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/DIGITAL_FORENSICS-312E81?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/DIGITAL_FORENSICS-312E81?style=for-the-badge\&logo=linux\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CTF-4338CA?style=for-the-badge&logo=hackthebox&logoColor=white](https://img.shields.io/badge/CTF-4338CA?style=for-the-badge\&logo=hackthebox\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CYBERSECURITY-6D28D9?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/CYBERSECURITY-6D28D9?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/DIGITAL_FORENSICS-312E81?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/DIGITAL_FORENSICS-312E81?style=for-the-badge\&logo=linux\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CTF-4338CA?style=for-the-badge&logo=hackthebox&logoColor=white](https://img.shields.io/badge/CTF-4338CA?style=for-the-badge\&logo=hackthebox\&logoColor=white)"/>
 
-\<img src="[https://img.shields.io/badge/OSINT-1D4ED8?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/OSINT-1D4ED8?style=for-the-badge\&logo=google\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CRYPTOGRAPHY-4C1D95?style=for-the-badge&logo=letsencrypt&logoColor=white](https://img.shields.io/badge/CRYPTOGRAPHY-4C1D95?style=for-the-badge\&logo=letsencrypt\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/STEGANOGRAPHY-7C3AED?style=for-the-badge&logo=protonmail&logoColor=white](https://img.shields.io/badge/STEGANOGRAPHY-7C3AED?style=for-the-badge\&logo=protonmail\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/OSINT-1D4ED8?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/OSINT-1D4ED8?style=for-the-badge\&logo=google\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CRYPTOGRAPHY-4C1D95?style=for-the-badge&logo=letsencrypt&logoColor=white](https://img.shields.io/badge/CRYPTOGRAPHY-4C1D95?style=for-the-badge\&logo=letsencrypt\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/STEGANOGRAPHY-7C3AED?style=for-the-badge&logo=protonmail&logoColor=white](https://img.shields.io/badge/STEGANOGRAPHY-7C3AED?style=for-the-badge\&logo=protonmail\&logoColor=white)"/>
 
 \</div>
 
